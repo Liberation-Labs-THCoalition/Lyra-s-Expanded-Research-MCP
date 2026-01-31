@@ -26,7 +26,7 @@ class RateLimiter:
             self.last_request = time.monotonic()
 
 
-_limiter = RateLimiter(config.RATE_LIMIT_RPS)
+_limiter = RateLimiter(config.S2_RATE_LIMIT_RPS)
 
 
 def _headers() -> dict:
